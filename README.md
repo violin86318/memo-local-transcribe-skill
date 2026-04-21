@@ -85,6 +85,19 @@ The skill workflow is intended to additionally create:
 - `scripts/`: shell entrypoints
 - `references/`: runtime and proofreading guidance
 
+## Reuse In Other Skills
+
+If you want another Agent or another SKILL to reuse this transcription capability directly, read:
+
+- `references/agent-reuse-manual.md`
+
+That file contains:
+- the exact command to run
+- the manifest fields to read
+- the naming rules for raw and proofread outputs
+- the subtitle-safe proofreading rules
+- a copy-ready block for another `SKILL.md`
+
 ## Notes
 
 - The default model preference order is defined in `scripts/memo_transcribe.sh`.
