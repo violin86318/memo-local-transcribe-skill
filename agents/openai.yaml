@@ -1,0 +1,7 @@
+interface:
+  display_name: "Memo Local Transcribe"
+  short_description: "Transcribe with Memo Whisper and output corrected subtitles"
+  default_prompt: "Use $memo-local-transcribe to transcribe this media with Memo's local Whisper model, then create proofread transcript and subtitle files."
+
+policy:
+  allow_implicit_invocation: true
